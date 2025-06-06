@@ -1,0 +1,38 @@
+[project]
+name = "lqr-controlling"
+version = "0.1.0"
+description = "LQR-RRT*: Optimal Motion Planning with Control Theory - Combining Linear Quadratic Regulator with RRT* for physics-based path planning"
+readme = "README.md"
+requires-python = ">=3.12"
+keywords = [
+    "robotics",
+    "motion-planning",
+    "optimal-control",
+    "lqr",
+    "rrt-star",
+    "path-planning",
+    "control-theory",
+    "trajectory-optimization",
+    "autonomous-systems",
+    "sampling-based-planning",
+]
+authors = [{ name = "Krishna" }]
+dependencies = ["numpy>=1.26.0", "scipy>=1.11.0", "matplotlib>=3.8.0"]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.4.0", "black>=23.0.0", "ruff>=0.1.0"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src"]
+
+[tool.black]
+line-length = 100
+target-version = ['py312']
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
